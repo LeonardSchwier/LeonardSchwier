@@ -4,7 +4,7 @@
 
 # Hi, I'm Leonard!
 
-[Website](https://leonardschwier.com) | [Mail](https://leonardschwier.com/mail.php)
+[Website](https://leonardschwier.com) | [Mail](mailto:hello@leonardschwier.com)
 
 ---
 
