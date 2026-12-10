@@ -8,9 +8,10 @@
 
 ---
 
+<!-- last-update: 2026-12-10 -->
 ### Projects I've contributed to
 
-#### <img src="https://raw.githubusercontent.com/LeonardSchwier/leotheca/HEAD/assets/icons/leotheca.svg" alt="" width="24" height="24"> [leotheca](https://github.com/LeonardSchwier/leotheca) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leotheca?style=flat)](https://github.com/LeonardSchwier/leotheca)
+#### <img src="https://raw.githubusercontent.com/LeonardSchwier/leotheca/HEAD/assets/icons/leotheca.svg" alt="" width="24" height="24"> [leotheca](https://github.com/LeonardSchwier/leotheca) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leotheca?style=flat)](https://github.com/LeonardSchwier/leotheca)
 
 *A free, offline-first Markdown viewer and editor for Linux, macOS, Windows and Android.*
 
@@ -18,7 +19,7 @@
 - Built note features such as full-text search, Smart Collections with kanban boards, and Mermaid diagrams ([a614245](https://github.com/LeonardSchwier/leotheca/commit/a614245), [21aebcc](https://github.com/LeonardSchwier/leotheca/commit/21aebcc), [#75](https://github.com/LeonardSchwier/leotheca/pull/75))
 - Added Android integration with home-screen widgets and share-to-capture, among others ([5ce2689](https://github.com/LeonardSchwier/leotheca/commit/5ce2689), [7e4f372](https://github.com/LeonardSchwier/leotheca/commit/7e4f372))
 
-#### <img src="https://raw.githubusercontent.com/LeonardSchwier/leoposta/HEAD/assets/icons/leoposta.svg" alt="" width="24" height="24"> [leoposta](https://github.com/LeonardSchwier/leoposta)
+#### <img src="https://raw.githubusercontent.com/LeonardSchwier/leoposta/HEAD/assets/icons/leoposta.svg" alt="" width="24" height="24"> [leoposta](https://github.com/LeonardSchwier/leoposta) (creator & maintainer)
 
 *A web-based mail client with calendar and contacts, also available as a desktop app.*
 
