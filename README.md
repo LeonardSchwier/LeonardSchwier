@@ -13,17 +13,22 @@
 
 
 
+
 #### <img src="https://raw.githubusercontent.com/LeonardSchwier/leotheca/HEAD/assets/icons/leotheca.svg" alt="" width="24" height="24"> [leotheca](https://github.com/LeonardSchwier/leotheca) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leotheca?style=flat)](https://github.com/LeonardSchwier/leotheca)
 
 *Contributions to this open-source project.*
 
-- Contributions ([91bcb82](https://github.com/LeonardSchwier/leotheca/commit/91bcb82a2f7b8ae1be8e9857958ed27016a7df95), [0653de3](https://github.com/LeonardSchwier/leotheca/commit/0653de3c20f4585e0cdfc5f87f2a7614274a4eed), [69e4c87](https://github.com/LeonardSchwier/leotheca/commit/69e4c87fb869b818de3604e84cc96184d5e417b4))
+- translate the settings panel, the sidebar and the tab bar (#149) ([91bcb82](https://github.com/LeonardSchwier/leotheca/commit/91bcb82a2f7b8ae1be8e9857958ed27016a7df95))
+- add a language setting and translate the Welcome dialog (#144) ([0653de3](https://github.com/LeonardSchwier/leotheca/commit/0653de3c20f4585e0cdfc5f87f2a7614274a4eed))
+- publish an installable Android test APK signed with a throw-away key ([69e4c87](https://github.com/LeonardSchwier/leotheca/commit/69e4c87fb869b818de3604e84cc96184d5e417b4))
 
 #### <img src="https://raw.githubusercontent.com/LeonardSchwier/leoposta/HEAD/assets/icons/leoposta.svg" alt="" width="24" height="24"> [leoposta](https://github.com/LeonardSchwier/leoposta) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leoposta?style=flat)](https://github.com/LeonardSchwier/leoposta)
 
 *Contributions to this open-source project.*
 
-- Contributions ([3526c81](https://github.com/LeonardSchwier/leoposta/commit/3526c8169ce7bc4a53cae74b5adc969f1e304c73), [9d35694](https://github.com/LeonardSchwier/leoposta/commit/9d3569421e72eabb603fec05c38baa58bfaeb11f), [b624d55](https://github.com/LeonardSchwier/leoposta/commit/b624d55aa043e8368de19f7147351302041dbf75))
+- optional grammar hints (LanguageTool on 127.0.0.1) (#85) ([3526c81](https://github.com/LeonardSchwier/leoposta/commit/3526c8169ce7bc4a53cae74b5adc969f1e304c73))
+- Preferences > Offline and the status line (package 5) (#87) ([9d35694](https://github.com/LeonardSchwier/leoposta/commit/9d3569421e72eabb603fec05c38baa58bfaeb11f))
+- calendars and contacts are copied, read and edited offline (package 4) (#83) ([b624d55](https://github.com/LeonardSchwier/leoposta/commit/b624d55aa043e8368de19f7147351302041dbf75))
 
 #### <img src="https://raw.githubusercontent.com/GiroCrab/GiroCrab/HEAD/docs/assets/app-icon.png" alt="" width="24" height="24"> [GiroCrab](https://github.com/GiroCrab/GiroCrab) [![GitHub stars](https://img.shields.io/github/stars/GiroCrab/GiroCrab?style=flat)](https://github.com/GiroCrab/GiroCrab)
 
@@ -54,8 +59,11 @@
 
 
 
+
 #### <img src="https://raw.githubusercontent.com/LeonardSchwier/leocycle/HEAD/assets/icons/leocycle.svg" alt="" width="24" height="24"> [leocycle](https://github.com/LeonardSchwier/leocycle) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leocycle?style=flat)](https://github.com/LeonardSchwier/leocycle)
 
 *Contributions to this open-source project.*
 
-- Contributions ([e1917ac](https://github.com/LeonardSchwier/leocycle/commit/e1917ac55e132d7e8cfdc84978c0d774b5a3eda9), [1949e96](https://github.com/LeonardSchwier/leocycle/commit/1949e96efa5d510ced8e2ea98d28f6f926222dfd), [bded851](https://github.com/LeonardSchwier/leocycle/commit/bded8510a1e8c9d0b43a93162677c450fae8feb4))
+- resolve climbs from the elevation profile and drop rides with their activity ([e1917ac](https://github.com/LeonardSchwier/leocycle/commit/e1917ac55e132d7e8cfdc84978c0d774b5a3eda9))
+- show level, achievements and climb bests in the app when switched on ([1949e96](https://github.com/LeonardSchwier/leocycle/commit/1949e96efa5d510ced8e2ea98d28f6f926222dfd))
+- optional levels, achievements and climb bests, off by default ([bded851](https://github.com/LeonardSchwier/leocycle/commit/bded8510a1e8c9d0b43a93162677c450fae8feb4))
