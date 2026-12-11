@@ -8,7 +8,7 @@
 
 ---
 
-<!-- last-update: 2026-12-10 -->
+<!-- last-update: 2026-12-11 -->
 ### Projects I've contributed to
 
 #### <img src="https://raw.githubusercontent.com/LeonardSchwier/leotheca/HEAD/assets/icons/leotheca.svg" alt="" width="24" height="24"> [leotheca](https://github.com/LeonardSchwier/leotheca) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leotheca?style=flat)](https://github.com/LeonardSchwier/leotheca)
