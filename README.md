@@ -12,6 +12,7 @@
 ### Projects I've contributed to
 
 
+
 #### <img src="https://raw.githubusercontent.com/LeonardSchwier/leotheca/HEAD/assets/icons/leotheca.svg" alt="" width="24" height="24"> [leotheca](https://github.com/LeonardSchwier/leotheca) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leotheca?style=flat)](https://github.com/LeonardSchwier/leotheca)
 
 *Contributions to this open-source project.*
@@ -50,6 +51,7 @@
 *A to-do list and time tracker for focused work.*
 
 - Hardened the error handler by stripping HTML tags from error text safely ([#12111](https://github.com/super-productivity/super-productivity/pull/12111))
+
 
 
 #### <img src="https://raw.githubusercontent.com/LeonardSchwier/leocycle/HEAD/assets/icons/leocycle.svg" alt="" width="24" height="24"> [leocycle](https://github.com/LeonardSchwier/leocycle) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leocycle?style=flat)](https://github.com/LeonardSchwier/leocycle)
