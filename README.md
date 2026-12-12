@@ -8,8 +8,9 @@
 
 ---
 
-<!-- last-update: 2026-12-11 -->
+<!-- last-update: 2026-12-12 -->
 ### Projects I've contributed to
+
 
 
 
@@ -26,11 +27,11 @@
 
 #### <img src="https://raw.githubusercontent.com/LeonardSchwier/leoposta/HEAD/assets/icons/leoposta.svg" alt="" width="24" height="24"> [leoposta](https://github.com/LeonardSchwier/leoposta) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leoposta?style=flat)](https://github.com/LeonardSchwier/leoposta)
 
-*Leoposta — Mail client (Svelte 5 + Tauri 2, IMAP/SMTP, PGP, offline PWA)*
+*Mail client (Svelte 5 + Tauri 2, IMAP/SMTP, PGP, offline PWA)*
 
-- Optional grammar hints (LanguageTool on 127.0.0.1) (#85) ([3526c81](https://github.com/LeonardSchwier/leoposta/commit/3526c8169ce7bc4a53cae74b5adc969f1e304c73))
-- Preferences > Offline and the status line (package 5) (#87) ([9d35694](https://github.com/LeonardSchwier/leoposta/commit/9d3569421e72eabb603fec05c38baa58bfaeb11f))
-- Calendars and contacts are copied, read and edited offline (package 4) (#83) ([b624d55](https://github.com/LeonardSchwier/leoposta/commit/b624d55aa043e8368de19f7147351302041dbf75))
+- Optional bandwidth ceiling and CONDSTORE flag pass (#97) ([85ad8d6](https://github.com/LeonardSchwier/leoposta/commit/85ad8d633885c466288a6e9b8adb4fb2c447ed26))
+- A damaged database is rebuilt, the copy pauses when the disk is nearly full (... ([597915a](https://github.com/LeonardSchwier/leoposta/commit/597915a23008884971b4326e8c1a13a486c3e33b))
+- Rate limit the whole API per client address (#84) ([f64e276](https://github.com/LeonardSchwier/leoposta/commit/f64e27630062a91a914f77c9f7d009a46e259b59))
 
 #### <img src="https://raw.githubusercontent.com/GiroCrab/GiroCrab/HEAD/docs/assets/app-icon.png" alt="" width="24" height="24"> [GiroCrab](https://github.com/GiroCrab/GiroCrab) [![GitHub stars](https://img.shields.io/github/stars/GiroCrab/GiroCrab?style=flat)](https://github.com/GiroCrab/GiroCrab)
 
@@ -64,10 +65,11 @@
 
 
 
+
 #### <img src="https://raw.githubusercontent.com/LeonardSchwier/leocycle/HEAD/assets/icons/leocycle.svg" alt="" width="24" height="24"> [leocycle](https://github.com/LeonardSchwier/leocycle) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leocycle?style=flat)](https://github.com/LeonardSchwier/leocycle)
 
 *Local, offline-first 3D indoor cycling simulator*
 
-- Resolve climbs from the elevation profile and drop rides with their activity ([e1917ac](https://github.com/LeonardSchwier/leocycle/commit/e1917ac55e132d7e8cfdc84978c0d774b5a3eda9))
-- Show level, achievements and climb bests in the app when switched on ([1949e96](https://github.com/LeonardSchwier/leocycle/commit/1949e96efa5d510ced8e2ea98d28f6f926222dfd))
-- Optional levels, achievements and climb bests, off by default ([bded851](https://github.com/LeonardSchwier/leocycle/commit/bded8510a1e8c9d0b43a93162677c450fae8feb4))
+- Four-stage Transalp from Munich to Riva del Garda ([47c79bb](https://github.com/LeonardSchwier/leocycle/commit/47c79bb1d3f0e825330f110968fbb48cbd1b3894))
+- Minimap, profile ahead and climb card stop at the finish of a one-way route ([eceb4d0](https://github.com/LeonardSchwier/leocycle/commit/eceb4d0fbde4d95a3b9315324f34e4764620987a))
+- One-way routes that end at a finish ([c6e052e](https://github.com/LeonardSchwier/leocycle/commit/c6e052eb2bdf9d73aa9af6f05aeb9b7973f0f38d))
