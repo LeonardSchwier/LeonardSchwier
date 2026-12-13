@@ -8,8 +8,9 @@
 
 ---
 
-<!-- last-update: 2026-12-12 -->
+<!-- last-update: 2026-12-13 -->
 ### Projects I've contributed to
+
 
 
 
@@ -21,17 +22,17 @@
 
 *Reference implementation for an agentic product development lifecycle, built as an offline-first Markdown notes app. Agents deliver every change under a documented, evidence-gated process.*
 
+- Find notes by a dense subsequence of their name as a fallback (#180) ([7de0431](https://github.com/LeonardSchwier/leotheca/commit/7de04314ab20321c2e23ae513cfd73a45a7f26c3))
+- Fold ligatures and special letters in fuzzy matching (#171) ([3b3f6f6](https://github.com/LeonardSchwier/leotheca/commit/3b3f6f67576d3aad42f51e0518864145d279beea))
 - Translate the settings panel, the sidebar and the tab bar (#149) ([91bcb82](https://github.com/LeonardSchwier/leotheca/commit/91bcb82a2f7b8ae1be8e9857958ed27016a7df95))
-- Add a language setting and translate the Welcome dialog (#144) ([0653de3](https://github.com/LeonardSchwier/leotheca/commit/0653de3c20f4585e0cdfc5f87f2a7614274a4eed))
-- Publish an installable Android test APK signed with a throw-away key ([69e4c87](https://github.com/LeonardSchwier/leotheca/commit/69e4c87fb869b818de3604e84cc96184d5e417b4))
 
 #### <img src="https://raw.githubusercontent.com/LeonardSchwier/leoposta/HEAD/assets/icons/leoposta.svg" alt="" width="24" height="24"> [leoposta](https://github.com/LeonardSchwier/leoposta) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leoposta?style=flat)](https://github.com/LeonardSchwier/leoposta)
 
 *Mail client (Svelte 5 + Tauri 2, IMAP/SMTP, PGP, offline PWA)*
 
-- Optional bandwidth ceiling and CONDSTORE flag pass (#97) ([85ad8d6](https://github.com/LeonardSchwier/leoposta/commit/85ad8d633885c466288a6e9b8adb4fb2c447ed26))
-- A damaged database is rebuilt, the copy pauses when the disk is nearly full (... ([597915a](https://github.com/LeonardSchwier/leoposta/commit/597915a23008884971b4326e8c1a13a486c3e33b))
-- Rate limit the whole API per client address (#84) ([f64e276](https://github.com/LeonardSchwier/leoposta/commit/f64e27630062a91a914f77c9f7d009a46e259b59))
+- Folder create, rename and delete go through the backend outbox (#109) ([66cabae](https://github.com/LeonardSchwier/leoposta/commit/66cabaea716d4691d6b7efa69f1b63a019d3152b))
+- Save Draft goes through the backend outbox when the server is unreachable (#110) ([30fb2eb](https://github.com/LeonardSchwier/leoposta/commit/30fb2eb4bcbff6687e1be3eb43a4f95cf182bdec))
+- MacOS token layer (#101) ([d6161a0](https://github.com/LeonardSchwier/leoposta/commit/d6161a0c0a023eb20cc8954dfdc7d2ab7b4cf3f1))
 
 #### <img src="https://raw.githubusercontent.com/GiroCrab/GiroCrab/HEAD/docs/assets/app-icon.png" alt="" width="24" height="24"> [GiroCrab](https://github.com/GiroCrab/GiroCrab) [![GitHub stars](https://img.shields.io/github/stars/GiroCrab/GiroCrab?style=flat)](https://github.com/GiroCrab/GiroCrab)
 
@@ -66,10 +67,17 @@
 
 
 
+
 #### <img src="https://raw.githubusercontent.com/LeonardSchwier/leocycle/HEAD/assets/icons/leocycle.svg" alt="" width="24" height="24"> [leocycle](https://github.com/LeonardSchwier/leocycle) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leocycle?style=flat)](https://github.com/LeonardSchwier/leocycle)
 
 *Local, offline-first 3D indoor cycling simulator*
 
+- Photographed sky, image-based light and aerial perspective in the ride (#12) ([b55f594](https://github.com/LeonardSchwier/leocycle/commit/b55f5946d284c297737974889eba37dadc679198))
 - Four-stage Transalp from Munich to Riva del Garda ([47c79bb](https://github.com/LeonardSchwier/leocycle/commit/47c79bb1d3f0e825330f110968fbb48cbd1b3894))
 - Minimap, profile ahead and climb card stop at the finish of a one-way route ([eceb4d0](https://github.com/LeonardSchwier/leocycle/commit/eceb4d0fbde4d95a3b9315324f34e4764620987a))
-- One-way routes that end at a finish ([c6e052e](https://github.com/LeonardSchwier/leocycle/commit/c6e052eb2bdf9d73aa9af6f05aeb9b7973f0f38d))
+
+#### <img src="https://avatars.githubusercontent.com/u/26824990?v=4" alt="" width="24" height="24"> [leoforma](https://github.com/LeonardSchwier/leoforma) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leoforma?style=flat)](https://github.com/LeonardSchwier/leoforma)
+
+*Contributions to this open-source project.*
+
+- Contributions ([0af025a](https://github.com/LeonardSchwier/leoforma/commit/0af025a6f8be2fd26d293e53150336374de63f55), [e34a9b4](https://github.com/LeonardSchwier/leoforma/commit/e34a9b4f7c38ee0250e23bd043539a3c67f160c4), [50d3f17](https://github.com/LeonardSchwier/leoforma/commit/50d3f17e5602b769dedc81e369ad4e4c18aca856))
