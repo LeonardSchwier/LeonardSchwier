@@ -18,21 +18,22 @@
 
 
 
+
 #### <img src="https://raw.githubusercontent.com/LeonardSchwier/leotheca/HEAD/assets/icons/leotheca.svg" alt="" width="24" height="24"> [leotheca](https://github.com/LeonardSchwier/leotheca) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leotheca?style=flat)](https://github.com/LeonardSchwier/leotheca)
 
 *Reference implementation for an agentic product development lifecycle, built as an offline-first Markdown notes app. Agents deliver every change under a documented, evidence-gated process.*
 
+- Rank closer name and content matches higher in relevance mode (#178) ([3e27cbc](https://github.com/LeonardSchwier/leotheca/commit/3e27cbc00f65666fec2f651b64885c0a1f7c1bf9))
 - Find notes by a dense subsequence of their name as a fallback (#180) ([7de0431](https://github.com/LeonardSchwier/leotheca/commit/7de04314ab20321c2e23ae513cfd73a45a7f26c3))
 - Fold ligatures and special letters in fuzzy matching (#171) ([3b3f6f6](https://github.com/LeonardSchwier/leotheca/commit/3b3f6f67576d3aad42f51e0518864145d279beea))
-- Translate the settings panel, the sidebar and the tab bar (#149) ([91bcb82](https://github.com/LeonardSchwier/leotheca/commit/91bcb82a2f7b8ae1be8e9857958ed27016a7df95))
 
 #### <img src="https://raw.githubusercontent.com/LeonardSchwier/leoposta/HEAD/assets/icons/leoposta.svg" alt="" width="24" height="24"> [leoposta](https://github.com/LeonardSchwier/leoposta) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leoposta?style=flat)](https://github.com/LeonardSchwier/leoposta)
 
 *Mail client (Svelte 5 + Tauri 2, IMAP/SMTP, PGP, offline PWA)*
 
+- Pause and resume the copy per account (#103) ([62b0fc8](https://github.com/LeonardSchwier/leoposta/commit/62b0fc8aca4a5030542db2fa49be68cf643b9be7))
 - Folder create, rename and delete go through the backend outbox (#109) ([66cabae](https://github.com/LeonardSchwier/leoposta/commit/66cabaea716d4691d6b7efa69f1b63a019d3152b))
 - Save Draft goes through the backend outbox when the server is unreachable (#110) ([30fb2eb](https://github.com/LeonardSchwier/leoposta/commit/30fb2eb4bcbff6687e1be3eb43a4f95cf182bdec))
-- MacOS token layer (#101) ([d6161a0](https://github.com/LeonardSchwier/leoposta/commit/d6161a0c0a023eb20cc8954dfdc7d2ab7b4cf3f1))
 
 #### <img src="https://raw.githubusercontent.com/GiroCrab/GiroCrab/HEAD/docs/assets/app-icon.png" alt="" width="24" height="24"> [GiroCrab](https://github.com/GiroCrab/GiroCrab) [![GitHub stars](https://img.shields.io/github/stars/GiroCrab/GiroCrab?style=flat)](https://github.com/GiroCrab/GiroCrab)
 
@@ -68,16 +69,20 @@
 
 
 
+
 #### <img src="https://raw.githubusercontent.com/LeonardSchwier/leocycle/HEAD/assets/icons/leocycle.svg" alt="" width="24" height="24"> [leocycle](https://github.com/LeonardSchwier/leocycle) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leocycle?style=flat)](https://github.com/LeonardSchwier/leocycle)
 
 *Local, offline-first 3D indoor cycling simulator*
 
+- Automatic graphics quality as the default, bloom on high (#15) ([9607f94](https://github.com/LeonardSchwier/leocycle/commit/9607f940d470bfcf3ba58de850a6d27dd140cc42))
+- Photographed asphalt, grass, gravel, rock and water in the ride (#13) ([c5bda5e](https://github.com/LeonardSchwier/leocycle/commit/c5bda5e1cfbcf22e3bd13128a27fb586229b3395))
 - Photographed sky, image-based light and aerial perspective in the ride (#12) ([b55f594](https://github.com/LeonardSchwier/leocycle/commit/b55f5946d284c297737974889eba37dadc679198))
-- Four-stage Transalp from Munich to Riva del Garda ([47c79bb](https://github.com/LeonardSchwier/leocycle/commit/47c79bb1d3f0e825330f110968fbb48cbd1b3894))
-- Minimap, profile ahead and climb card stop at the finish of a one-way route ([eceb4d0](https://github.com/LeonardSchwier/leocycle/commit/eceb4d0fbde4d95a3b9315324f34e4764620987a))
+
 
 #### <img src="https://avatars.githubusercontent.com/u/26824990?v=4" alt="" width="24" height="24"> [leoforma](https://github.com/LeonardSchwier/leoforma) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leoforma?style=flat)](https://github.com/LeonardSchwier/leoforma)
 
-*Contributions to this open-source project.*
+*Shared design system and UI library of the Leo apps (tokens, fonts, accessible Preact components).*
 
-- Contributions ([0af025a](https://github.com/LeonardSchwier/leoforma/commit/0af025a6f8be2fd26d293e53150336374de63f55), [e34a9b4](https://github.com/LeonardSchwier/leoforma/commit/e34a9b4f7c38ee0250e23bd043539a3c67f160c4), [50d3f17](https://github.com/LeonardSchwier/leoforma/commit/50d3f17e5602b769dedc81e369ad4e4c18aca856))
+- Adwaita theme uses its symbolic icon set by default (#25) ([0af025a](https://github.com/LeonardSchwier/leoforma/commit/0af025a6f8be2fd26d293e53150336374de63f55))
+- Per-accent high-contrast colours for the Adwaita theme ([e34a9b4](https://github.com/LeonardSchwier/leoforma/commit/e34a9b4f7c38ee0250e23bd043539a3c67f160c4))
+- Adwaita high-contrast palette driven by data-contrast (#23) ([50d3f17](https://github.com/LeonardSchwier/leoforma/commit/50d3f17e5602b769dedc81e369ad4e4c18aca856))
