@@ -8,8 +8,9 @@
 
 ---
 
-<!-- last-update: 2026-12-13 -->
+<!-- last-update: 2026-12-14 -->
 ### Projects I've contributed to
+
 
 
 
@@ -23,17 +24,17 @@
 
 *Reference implementation for an agentic product development lifecycle, built as an offline-first Markdown notes app. Agents deliver every change under a documented, evidence-gated process.*
 
+- Tolerate one typo in a single search word, in names and content (#183) ([00867ce](https://github.com/LeonardSchwier/leotheca/commit/00867ce96bfdd93790134d7cffff255ea760247b))
+- Translate shortcut names, Link Diagnostics, Open with steps, icon names and s... ([621a64a](https://github.com/LeonardSchwier/leotheca/commit/621a64aeb796472800311b88e8369111af6c7105))
 - Rank closer name and content matches higher in relevance mode (#178) ([3e27cbc](https://github.com/LeonardSchwier/leotheca/commit/3e27cbc00f65666fec2f651b64885c0a1f7c1bf9))
-- Find notes by a dense subsequence of their name as a fallback (#180) ([7de0431](https://github.com/LeonardSchwier/leotheca/commit/7de04314ab20321c2e23ae513cfd73a45a7f26c3))
-- Fold ligatures and special letters in fuzzy matching (#171) ([3b3f6f6](https://github.com/LeonardSchwier/leotheca/commit/3b3f6f67576d3aad42f51e0518864145d279beea))
 
 #### <img src="https://raw.githubusercontent.com/LeonardSchwier/leoposta/HEAD/assets/icons/leoposta.svg" alt="" width="24" height="24"> [leoposta](https://github.com/LeonardSchwier/leoposta) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leoposta?style=flat)](https://github.com/LeonardSchwier/leoposta)
 
 *Mail client (Svelte 5 + Tauri 2, IMAP/SMTP, PGP, offline PWA)*
 
-- Pause and resume the copy per account (#103) ([62b0fc8](https://github.com/LeonardSchwier/leoposta/commit/62b0fc8aca4a5030542db2fa49be68cf643b9be7))
-- Folder create, rename and delete go through the backend outbox (#109) ([66cabae](https://github.com/LeonardSchwier/leoposta/commit/66cabaea716d4691d6b7efa69f1b63a019d3152b))
-- Save Draft goes through the backend outbox when the server is unreachable (#110) ([30fb2eb](https://github.com/LeonardSchwier/leoposta/commit/30fb2eb4bcbff6687e1be3eb43a4f95cf182bdec))
+- QRESYNC incremental sync with fallback to the full comparison (#117) ([f036c81](https://github.com/LeonardSchwier/leoposta/commit/f036c8180aa533753b23c530aa9c1bfc26e62c0a))
+- Scope and folder choice per account in Preferences > Offline (#116) ([d180a8c](https://github.com/LeonardSchwier/leoposta/commit/d180a8ce292081e967592aa4cecc89b4e1ee1c20))
+- Toast with the server's reason when a queued change fails, with a way to open... ([2629861](https://github.com/LeonardSchwier/leoposta/commit/262986188b5126100936bfa09a83f086f1ef3bae))
 
 #### <img src="https://raw.githubusercontent.com/GiroCrab/GiroCrab/HEAD/docs/assets/app-icon.png" alt="" width="24" height="24"> [GiroCrab](https://github.com/GiroCrab/GiroCrab) [![GitHub stars](https://img.shields.io/github/stars/GiroCrab/GiroCrab?style=flat)](https://github.com/GiroCrab/GiroCrab)
 
@@ -70,13 +71,14 @@
 
 
 
+
 #### <img src="https://raw.githubusercontent.com/LeonardSchwier/leocycle/HEAD/assets/icons/leocycle.svg" alt="" width="24" height="24"> [leocycle](https://github.com/LeonardSchwier/leocycle) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leocycle?style=flat)](https://github.com/LeonardSchwier/leocycle)
 
 *Local, offline-first 3D indoor cycling simulator*
 
-- Automatic graphics quality as the default, bloom on high (#15) ([9607f94](https://github.com/LeonardSchwier/leocycle/commit/9607f940d470bfcf3ba58de850a6d27dd140cc42))
-- Photographed asphalt, grass, gravel, rock and water in the ride (#13) ([c5bda5e](https://github.com/LeonardSchwier/leocycle/commit/c5bda5e1cfbcf22e3bd13128a27fb586229b3395))
-- Photographed sky, image-based light and aerial perspective in the ride (#12) ([b55f594](https://github.com/LeonardSchwier/leocycle/commit/b55f5946d284c297737974889eba37dadc679198))
+- Richer trees, understory and meadow (#27) ([29914d1](https://github.com/LeonardSchwier/leocycle/commit/29914d1ba9a90461a670cebac868e200f853669e))
+- House details and weathering (#26) ([721dfd8](https://github.com/LeonardSchwier/leocycle/commit/721dfd8aaa399544b9978120f4dd973acb72fdb8))
+- Riding position follows speed, gradient and power (#25) ([e3fc2ac](https://github.com/LeonardSchwier/leocycle/commit/e3fc2ac64ae7a9dfc6d917e65d83bc1a061a0a47))
 
 
 #### <img src="https://avatars.githubusercontent.com/u/26824990?v=4" alt="" width="24" height="24"> [leoforma](https://github.com/LeonardSchwier/leoforma) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leoforma?style=flat)](https://github.com/LeonardSchwier/leoforma)
