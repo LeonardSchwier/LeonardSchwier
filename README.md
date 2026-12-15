@@ -8,8 +8,9 @@
 
 ---
 
-<!-- last-update: 2026-12-14 -->
+<!-- last-update: 2026-12-15 -->
 ### Projects I've contributed to
+
 
 
 
@@ -72,13 +73,14 @@
 
 
 
+
 #### <img src="https://raw.githubusercontent.com/LeonardSchwier/leocycle/HEAD/assets/icons/leocycle.svg" alt="" width="24" height="24"> [leocycle](https://github.com/LeonardSchwier/leocycle) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leocycle?style=flat)](https://github.com/LeonardSchwier/leocycle)
 
 *Local, offline-first 3D indoor cycling simulator*
 
-- Richer trees, understory and meadow (#27) ([29914d1](https://github.com/LeonardSchwier/leocycle/commit/29914d1ba9a90461a670cebac868e200f853669e))
-- House details and weathering (#26) ([721dfd8](https://github.com/LeonardSchwier/leocycle/commit/721dfd8aaa399544b9978120f4dd973acb72fdb8))
-- Riding position follows speed, gradient and power (#25) ([e3fc2ac](https://github.com/LeonardSchwier/leocycle/commit/e3fc2ac64ae7a9dfc6d917e65d83bc1a061a0a47))
+- Supersample Automatic and High, sharper shadows and textures (#44) ([31f8059](https://github.com/LeonardSchwier/leocycle/commit/31f80594370a21b9748eaa7d540d496349249e59))
+- Regional house styles on map routes (#43) ([6458b22](https://github.com/LeonardSchwier/leocycle/commit/6458b220aab4c5892081345ab206c7efdcb7d3dc))
+- Dense grass carpet beside map routes (#42) ([975f95b](https://github.com/LeonardSchwier/leocycle/commit/975f95b45165376e2fa3dbcfb562e14ff015be1c))
 
 
 #### <img src="https://avatars.githubusercontent.com/u/26824990?v=4" alt="" width="24" height="24"> [leoforma](https://github.com/LeonardSchwier/leoforma) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leoforma?style=flat)](https://github.com/LeonardSchwier/leoforma)
