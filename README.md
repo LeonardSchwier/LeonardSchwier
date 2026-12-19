@@ -8,8 +8,9 @@
 
 ---
 
-<!-- last-update: 2026-12-18 -->
+<!-- last-update: 2026-12-19 -->
 ### Projects I've contributed to
+
 
 
 
@@ -80,6 +81,7 @@
 
 
 
+
 #### <img src="https://raw.githubusercontent.com/LeonardSchwier/leocycle/HEAD/assets/icons/leocycle.svg" alt="" width="24" height="24"> [leocycle](https://github.com/LeonardSchwier/leocycle) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leocycle?style=flat)](https://github.com/LeonardSchwier/leocycle)
 
 *Local, offline-first 3D indoor cycling simulator*
@@ -96,3 +98,9 @@
 - Adwaita theme uses its symbolic icon set by default (#25) ([0af025a](https://github.com/LeonardSchwier/leoforma/commit/0af025a6f8be2fd26d293e53150336374de63f55))
 - Per-accent high-contrast colours for the Adwaita theme ([e34a9b4](https://github.com/LeonardSchwier/leoforma/commit/e34a9b4f7c38ee0250e23bd043539a3c67f160c4))
 - Adwaita high-contrast palette driven by data-contrast (#23) ([50d3f17](https://github.com/LeonardSchwier/leoforma/commit/50d3f17e5602b769dedc81e369ad4e4c18aca856))
+
+#### <img src="https://avatars.githubusercontent.com/u/25216660?v=4" alt="" width="24" height="24"> [Etar-Calendar](https://github.com/Etar-Group/Etar-Calendar) [![GitHub stars](https://img.shields.io/github/stars/Etar-Group/Etar-Calendar?style=flat)](https://github.com/Etar-Group/Etar-Calendar)
+
+*Contributions to this open-source project.*
+
+- Contributions ([#2240](https://github.com/Etar-Group/Etar-Calendar/pull/2240))
