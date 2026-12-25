@@ -8,8 +8,9 @@
 
 ---
 
-<!-- last-update: 2026-12-24 -->
+<!-- last-update: 2026-12-25 -->
 ### Projects I've contributed to
+
 
 
 
@@ -34,9 +35,9 @@
 
 *Reference implementation for an agentic product development lifecycle, built as an offline-first Markdown notes app. Agents deliver every change under a documented, evidence-gated process.*
 
+- Harden workspace path checks, symlink handling and saveed ([7d2d521](https://github.com/LeonardSchwier/leotheca/commit/7d2d521163e35ef4c4371cc88654422bfa00b0e1))
 - Tolerate one typo in a single search word, in names and content (#183) ([00867ce](https://github.com/LeonardSchwier/leotheca/commit/00867ce96bfdd93790134d7cffff255ea760247b))
 - Translate shortcut names, Link Diagnostics, Open with steps, icon names and s... ([621a64a](https://github.com/LeonardSchwier/leotheca/commit/621a64aeb796472800311b88e8369111af6c7105))
-- Rank closer name and content matches higher in relevance mode (#178) ([3e27cbc](https://github.com/LeonardSchwier/leotheca/commit/3e27cbc00f65666fec2f651b64885c0a1f7c1bf9))
 
 #### <img src="https://raw.githubusercontent.com/LeonardSchwier/leoposta/HEAD/assets/icons/leoposta.svg" alt="" width="24" height="24"> [leoposta](https://github.com/LeonardSchwier/leoposta) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leoposta?style=flat)](https://github.com/LeonardSchwier/leoposta)
 
@@ -72,6 +73,7 @@
 *A to-do list and time tracker for focused work.*
 
 - Hardened the error handler by stripping HTML tags from error text safely ([#12111](https://github.com/super-productivity/super-productivity/pull/12111))
+
 
 
 
