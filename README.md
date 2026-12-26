@@ -8,8 +8,9 @@
 
 ---
 
-<!-- last-update: 2026-12-25 -->
+<!-- last-update: 2026-12-26 -->
 ### Projects I've contributed to
+
 
 
 
@@ -43,9 +44,9 @@
 
 *Mail client (Svelte 5 + Tauri 2, IMAP/SMTP, PGP, offline PWA)*
 
-- QRESYNC incremental sync with fallback to the full comparison (#117) ([f036c81](https://github.com/LeonardSchwier/leoposta/commit/f036c8180aa533753b23c530aa9c1bfc26e62c0a))
-- Scope and folder choice per account in Preferences > Offline (#116) ([d180a8c](https://github.com/LeonardSchwier/leoposta/commit/d180a8ce292081e967592aa4cecc89b4e1ee1c20))
-- Toast with the server's reason when a queued change fails, with a way to open... ([2629861](https://github.com/LeonardSchwier/leoposta/commit/262986188b5126100936bfa09a83f086f1ef3bae))
+- Snooze a message until a chosen time ([9ba450d](https://github.com/LeonardSchwier/leoposta/commit/9ba450d81e1dab4bb021f6d5782d34e00e44e9fd))
+- Export and import of the settinged ([8f4aa05](https://github.com/LeonardSchwier/leoposta/commit/8f4aa05c30773fc7f039d7e7b5d546b7f77072e5))
+- Look up server settings for a new account ([afeb40d](https://github.com/LeonardSchwier/leoposta/commit/afeb40d3c6313df1bb1297a8dc46df3d6b33756d))
 
 #### <img src="https://raw.githubusercontent.com/GiroCrab/GiroCrab/HEAD/docs/assets/app-icon.png" alt="" width="24" height="24"> [GiroCrab](https://github.com/GiroCrab/GiroCrab) [![GitHub stars](https://img.shields.io/github/stars/GiroCrab/GiroCrab?style=flat)](https://github.com/GiroCrab/GiroCrab)
 
@@ -73,6 +74,7 @@
 *A to-do list and time tracker for focused work.*
 
 - Hardened the error handler by stripping HTML tags from error text safely ([#12111](https://github.com/super-productivity/super-productivity/pull/12111))
+
 
 
 
