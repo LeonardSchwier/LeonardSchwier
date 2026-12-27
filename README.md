@@ -8,8 +8,9 @@
 
 ---
 
-<!-- last-update: 2026-12-26 -->
+<!-- last-update: 2026-12-27 -->
 ### Projects I've contributed to
+
 
 
 
@@ -44,9 +45,9 @@
 
 *Mail client (Svelte 5 + Tauri 2, IMAP/SMTP, PGP, offline PWA)*
 
-- Snooze a message until a chosen time ([9ba450d](https://github.com/LeonardSchwier/leoposta/commit/9ba450d81e1dab4bb021f6d5782d34e00e44e9fd))
-- Export and import of the settinged ([8f4aa05](https://github.com/LeonardSchwier/leoposta/commit/8f4aa05c30773fc7f039d7e7b5d546b7f77072e5))
-- Look up server settings for a new account ([afeb40d](https://github.com/LeonardSchwier/leoposta/commit/afeb40d3c6313df1bb1297a8dc46df3d6b33756d))
+- Popovers, a header bar per pane and an adaptive layout ([deb613b](https://github.com/LeonardSchwier/leoposta/commit/deb613ba542d007b8721aba0b06d3a8a2fca16ea))
+- Sign, encrypt, decrypt and verify S/MIME mail ([20644e3](https://github.com/LeonardSchwier/leoposta/commit/20644e3e340a392c14f5ca060bd6965e2e61e8a1))
+- Publish your OpenPGP key and recover it ([b68a7b1](https://github.com/LeonardSchwier/leoposta/commit/b68a7b138871b1df2d769fca14623939bc70a1c0))
 
 #### <img src="https://raw.githubusercontent.com/GiroCrab/GiroCrab/HEAD/docs/assets/app-icon.png" alt="" width="24" height="24"> [GiroCrab](https://github.com/GiroCrab/GiroCrab) [![GitHub stars](https://img.shields.io/github/stars/GiroCrab/GiroCrab?style=flat)](https://github.com/GiroCrab/GiroCrab)
 
@@ -96,6 +97,7 @@
 
 
 
+
 #### <img src="https://raw.githubusercontent.com/LeonardSchwier/leocycle/HEAD/assets/icons/leocycle.svg" alt="" width="24" height="24"> [leocycle](https://github.com/LeonardSchwier/leocycle) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leocycle?style=flat)](https://github.com/LeonardSchwier/leocycle)
 
 *Local, offline-first 3D indoor cycling simulator*
@@ -109,9 +111,9 @@
 
 *Shared design system and UI library of the Leo apps (tokens, fonts, accessible Preact components).*
 
+- Native libadwaita accent roles for the Adwaita palette ([361c66c](https://github.com/LeonardSchwier/leoforma/commit/361c66c60892c810ebe75b7f6d9c5b339157f630))
 - Adwaita theme uses its symbolic icon set by default (#25) ([0af025a](https://github.com/LeonardSchwier/leoforma/commit/0af025a6f8be2fd26d293e53150336374de63f55))
 - Per-accent high-contrast colours for the Adwaita theme ([e34a9b4](https://github.com/LeonardSchwier/leoforma/commit/e34a9b4f7c38ee0250e23bd043539a3c67f160c4))
-- Adwaita high-contrast palette driven by data-contrast (#23) ([50d3f17](https://github.com/LeonardSchwier/leoforma/commit/50d3f17e5602b769dedc81e369ad4e4c18aca856))
 
 #### <img src="https://avatars.githubusercontent.com/u/25216660?v=4" alt="" width="24" height="24"> [Etar-Calendar](https://github.com/Etar-Group/Etar-Calendar) [![GitHub stars](https://img.shields.io/github/stars/Etar-Group/Etar-Calendar?style=flat)](https://github.com/Etar-Group/Etar-Calendar)
 
