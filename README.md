@@ -8,8 +8,9 @@
 
 ---
 
-<!-- last-update: 2026-12-30 -->
+<!-- last-update: 2026-12-31 -->
 ### Projects I've contributed to
+
 
 
 
@@ -40,17 +41,17 @@
 
 *Reference implementation for an agentic product development lifecycle, built as an offline-first Markdown notes app. Agents deliver every change under a documented, evidence-gated process.*
 
+- Simplify the workspace and defer PDF loading in 2.0.0 ([e127312](https://github.com/LeonardSchwier/leotheca/commit/e127312a3a81488443af516580cf45775a4943fe))
 - Harden workspace path checks, symlink handling and saveed ([7d2d521](https://github.com/LeonardSchwier/leotheca/commit/7d2d521163e35ef4c4371cc88654422bfa00b0e1))
 - Tolerate one typo in a single search word, in names and content (#183) ([00867ce](https://github.com/LeonardSchwier/leotheca/commit/00867ce96bfdd93790134d7cffff255ea760247b))
-- Translate shortcut names, Link Diagnostics, Open with steps, icon names and s... ([621a64a](https://github.com/LeonardSchwier/leotheca/commit/621a64aeb796472800311b88e8369111af6c7105))
 
 #### <img src="https://raw.githubusercontent.com/LeonardSchwier/leoposta/HEAD/assets/icons/leoposta.svg" alt="" width="24" height="24"> [leoposta](https://github.com/LeonardSchwier/leoposta) (creator & maintainer) [![GitHub stars](https://img.shields.io/github/stars/LeonardSchwier/leoposta?style=flat)](https://github.com/LeonardSchwier/leoposta)
 
 *Mail client (Svelte 5 + Tauri 2, IMAP/SMTP, PGP, offline PWA)*
 
+- Keep combined inbox actions and colours with their accounted ([17001a7](https://github.com/LeonardSchwier/leoposta/commit/17001a749b234c05458d583867285a710a2e7fef))
+- Import and export native contact and calendar fileed ([31ee3c3](https://github.com/LeonardSchwier/leoposta/commit/31ee3c34f03eabc42516d05464908a49a5065ae6))
 - Popovers, a header bar per pane and an adaptive layout ([deb613b](https://github.com/LeonardSchwier/leoposta/commit/deb613ba542d007b8721aba0b06d3a8a2fca16ea))
-- Sign, encrypt, decrypt and verify S/MIME mail ([20644e3](https://github.com/LeonardSchwier/leoposta/commit/20644e3e340a392c14f5ca060bd6965e2e61e8a1))
-- Publish your OpenPGP key and recover it ([b68a7b1](https://github.com/LeonardSchwier/leoposta/commit/b68a7b138871b1df2d769fca14623939bc70a1c0))
 
 #### <img src="https://raw.githubusercontent.com/GiroCrab/GiroCrab/HEAD/docs/assets/app-icon.png" alt="" width="24" height="24"> [GiroCrab](https://github.com/GiroCrab/GiroCrab) [![GitHub stars](https://img.shields.io/github/stars/GiroCrab/GiroCrab?style=flat)](https://github.com/GiroCrab/GiroCrab)
 
@@ -78,6 +79,7 @@
 *A to-do list and time tracker for focused work.*
 
 - Hardened the error handler by stripping HTML tags from error text safely ([#12111](https://github.com/super-productivity/super-productivity/pull/12111))
+
 
 
 
